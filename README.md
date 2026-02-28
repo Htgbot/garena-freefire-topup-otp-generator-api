@@ -43,19 +43,19 @@ This is the official public OTP generator released by **HTG Digital Store** for 
 ### Endpoint
 
 ```
-GET https://yourdomain.com/otp.php?key={YOUR_BASE32_KEY}
+GET https://harry.lkdevs.com/works/garena_topup_otp.php?key={YOUR_BASE32_KEY}
 ```
 
 ### cURL
 
 ```bash
-curl "https://yourdomain.com/otp.php?key=JBSWY3DPEHPK3PXP"
+curl "https://harry.lkdevs.com/works/garena_topup_otp.php?key=JBSWY3DPEHPK3PXP"
 ```
 
 ### JavaScript / Fetch
 
 ```javascript
-const res  = await fetch('https://yourdomain.com/otp.php?key=YOUR_KEY');
+const res  = await fetch('https://harry.lkdevs.com/works/garena_topup_otp.php?key=YOUR_KEY');
 const data = await res.json();
 
 console.log(data.otp);        // "482931"
@@ -68,7 +68,7 @@ console.log(data.interval);   // 180
 ```python
 import requests
 
-r    = requests.get('https://yourdomain.com/otp.php', params={'key': 'YOUR_KEY'})
+r    = requests.get('https://harry.lkdevs.com/works/garena_topup_otp.php', params={'key': 'YOUR_KEY'})
 data = r.json()
 
 print(data['otp'])        # 482931
@@ -80,7 +80,7 @@ print(data['valid_till']) # 143
 ```javascript
 const https = require('https');
 
-https.get('https://yourdomain.com/otp.php?key=YOUR_KEY', res => {
+https.get('https://harry.lkdevs.com/works/garena_topup_otp.php?key=YOUR_KEY', res => {
   let body = '';
   res.on('data', c => body += c);
   res.on('end', () => {
@@ -241,6 +241,10 @@ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
 **⭐ Star this repo if it helped you!**
 
 Built with ❤️ by [Harry](https://harry.lkdevs.com) · [HTG Digital Store](https://htgtopup.com)
+
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B94%20756%20918%20599-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/94756918599?text=Hi%20Harry%2C%20I%20found%20your%20Garena%20OTP%20Generator%20on%20GitHub%20and%20would%20like%20more%20info.)
+
+</div>
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B94%20756%20918%20599-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/94756918599?text=Hi%20Harry%2C%20I%20found%20your%20Garena%20OTP%20Generator%20on%20GitHub%20and%20would%20like%20more%20info.)
 
